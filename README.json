@@ -16,10 +16,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:54:37Z",
-            "open_issues": 1355,
+            "open_issues": 1358,
             "owner": "typst",
             "repo": "typst",
-            "stars": 57482,
+            "stars": 57513,
             "topics": [
               "compiler",
               "markup",
@@ -1260,8 +1260,8 @@
                 "id": 633999608,
                 "language": "Typst",
                 "license": "Apache-2.0",
-                "last_commit": "2026-03-27T14:22:03Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-28T15:08:39Z",
+                "open_issues": 10,
                 "owner": "RolfBremer",
                 "repo": "in-dexter",
                 "stars": 85,
@@ -1336,8 +1336,8 @@
                 "id": 628408767,
                 "language": "Typst",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-10-27T11:52:45Z",
-                "open_issues": 79,
+                "last_commit": "2026-11-28T11:46:58Z",
+                "open_issues": 78,
                 "owner": "cetz-package",
                 "repo": "cetz",
                 "stars": 1883,
@@ -1790,7 +1790,7 @@
             "open_issues": 10,
             "owner": "messense",
             "repo": "typst-py",
-            "stars": 368,
+            "stars": 369,
             "topics": [
               "typst"
             ]
@@ -2177,7 +2177,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:59:09.635Z",
+    "last_updated": "2026-11-29T03:56:41.047Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Typst 列表中文版",
