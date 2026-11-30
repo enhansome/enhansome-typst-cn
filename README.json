@@ -15,11 +15,11 @@
             "id": 210702427,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:54:37Z",
-            "open_issues": 1358,
+            "last_commit": "2026-11-30T03:27:07Z",
+            "open_issues": 1359,
             "owner": "typst",
             "repo": "typst",
-            "stars": 57513,
+            "stars": 57538,
             "topics": [
               "compiler",
               "markup",
@@ -108,7 +108,7 @@
                 "open_issues": 9,
                 "owner": "ItsEthra",
                 "repo": "typst-live",
-                "stars": 137,
+                "stars": 138,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:39.397Z"
@@ -923,8 +923,8 @@
                 "id": 634051351,
                 "language": "Typst",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T03:25:24Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-30T03:25:12Z",
+                "open_issues": 1,
                 "owner": "yunanwg",
                 "repo": "brilliant-CV",
                 "stars": 853,
@@ -1045,7 +1045,7 @@
                 "open_issues": 0,
                 "owner": "Harkunwar",
                 "repo": "attractive-typst-resume",
-                "stars": 115,
+                "stars": 116,
                 "topics": [
                   "nix",
                   "resume",
@@ -1337,10 +1337,10 @@
                 "language": "Typst",
                 "license": "LGPL-3.0",
                 "last_commit": "2026-11-28T11:46:58Z",
-                "open_issues": 78,
+                "open_issues": 79,
                 "owner": "cetz-package",
                 "repo": "cetz",
-                "stars": 1883,
+                "stars": 1884,
                 "topics": [
                   "cetz",
                   "typst",
@@ -2177,7 +2177,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:56:41.047Z",
+    "last_updated": "2026-11-30T04:31:26.458Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Typst 列表中文版",
