@@ -15,11 +15,11 @@
             "id": 210702427,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T03:27:07Z",
-            "open_issues": 1359,
+            "last_commit": "2026-11-30T12:51:13Z",
+            "open_issues": 1360,
             "owner": "typst",
             "repo": "typst",
-            "stars": 57538,
+            "stars": 57582,
             "topics": [
               "compiler",
               "markup",
@@ -923,11 +923,11 @@
                 "id": 634051351,
                 "language": "Typst",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T03:25:12Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T09:40:42Z",
+                "open_issues": 0,
                 "owner": "yunanwg",
                 "repo": "brilliant-CV",
-                "stars": 853,
+                "stars": 854,
                 "topics": [
                   "cv",
                   "pdf",
@@ -955,7 +955,7 @@
                 "open_issues": 2,
                 "owner": "skyzh",
                 "repo": "chicv",
-                "stars": 730,
+                "stars": 729,
                 "topics": [
                   "template",
                   "typst",
@@ -1340,7 +1340,7 @@
                 "open_issues": 79,
                 "owner": "cetz-package",
                 "repo": "cetz",
-                "stars": 1884,
+                "stars": 1886,
                 "topics": [
                   "cetz",
                   "typst",
@@ -1614,7 +1614,7 @@
                 "open_issues": 10,
                 "owner": "Leedehai",
                 "repo": "typst-physics",
-                "stars": 622,
+                "stars": 624,
                 "topics": [
                   "typst",
                   "typst-package"
@@ -1763,7 +1763,7 @@
             "open_issues": 73,
             "owner": "Myriad-Dreamin",
             "repo": "typst.ts",
-            "stars": 1265,
+            "stars": 1266,
             "topics": [
               "browser",
               "nodejs",
@@ -1790,7 +1790,7 @@
             "open_issues": 10,
             "owner": "messense",
             "repo": "typst-py",
-            "stars": 369,
+            "stars": 371,
             "topics": [
               "typst"
             ]
@@ -2177,7 +2177,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:31:26.458Z",
+    "last_updated": "2026-12-01T12:17:03.732Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Typst 列表中文版",
