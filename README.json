@@ -15,11 +15,11 @@
             "id": 210702427,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T12:51:13Z",
-            "open_issues": 1360,
+            "last_commit": "2026-12-01T15:23:42Z",
+            "open_issues": 1361,
             "owner": "typst",
             "repo": "typst",
-            "stars": 57582,
+            "stars": 57648,
             "topics": [
               "compiler",
               "markup",
@@ -87,7 +87,7 @@
                 "open_issues": 33,
                 "owner": "astrale-sharp",
                 "repo": "typstfmt",
-                "stars": 247,
+                "stars": 246,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:39.397Z"
@@ -240,7 +240,7 @@
                 "open_issues": 24,
                 "owner": "typst",
                 "repo": "templates",
-                "stars": 435,
+                "stars": 436,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:39.397Z"
@@ -902,7 +902,7 @@
                 "open_issues": 3,
                 "owner": "OrangeX4",
                 "repo": "Chinese-Resume-in-Typst",
-                "stars": 992,
+                "stars": 998,
                 "topics": [
                   "resume",
                   "typst",
@@ -927,7 +927,7 @@
                 "open_issues": 0,
                 "owner": "yunanwg",
                 "repo": "brilliant-CV",
-                "stars": 854,
+                "stars": 855,
                 "topics": [
                   "cv",
                   "pdf",
@@ -1340,7 +1340,7 @@
                 "open_issues": 79,
                 "owner": "cetz-package",
                 "repo": "cetz",
-                "stars": 1886,
+                "stars": 1887,
                 "topics": [
                   "cetz",
                   "typst",
@@ -1929,7 +1929,7 @@
                 "open_issues": 9,
                 "owner": "SeniorMars",
                 "repo": "tree-sitter-typst",
-                "stars": 172,
+                "stars": 171,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:39.397Z"
@@ -2014,7 +2014,7 @@
                 "open_issues": 103,
                 "owner": "nvarner",
                 "repo": "typst-lsp",
-                "stars": 1147,
+                "stars": 1146,
                 "topics": [
                   "lsp",
                   "lsp-server",
@@ -2080,7 +2080,7 @@
                 "open_issues": 21,
                 "owner": "kaarmu",
                 "repo": "typst.vim",
-                "stars": 389,
+                "stars": 388,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:39.397Z"
@@ -2177,7 +2177,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:17:03.732Z",
+    "last_updated": "2026-12-02T18:32:11.572Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Typst 列表中文版",
